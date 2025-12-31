@@ -1,0 +1,9 @@
+name: GHA-test-selfhosted-runner
+on: 
+ push
+jobs: 
+ build:
+  runs-on: self-hosted
+  steps:
+    - name: message
+      run: echo "Welcome to GithunActions from EC2 self hosted runner!"
